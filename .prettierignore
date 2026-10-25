@@ -1,0 +1,8 @@
+node_modules
+.next
+.next-e2e
+.data
+test-results
+playwright-report
+package-lock.json
+my_thought_proposal_codex.md
